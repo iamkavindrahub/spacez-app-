@@ -1,0 +1,51 @@
+SPACEZ: CHOOSING A VILLA AS A GROUP
+[Your name] · Associate Product Designer assignment
+
+WHO IT'S FOR
+• The organiser, usually the person who ends up paying.
+• 3–10 friends or family who mostly live in WhatsApp and only open the app when sent a link.
+
+THE REAL PROBLEM
+• Deciding and paying happen in different places. The group decides in WhatsApp, then one person pays and the rest join later.
+• Screenshots go stale, because prices change with dates and group size.
+• Nobody can see what the group actually agreed, and one person carries the money risk.
+• A shared list alone doesn't fix it. Airbnb says over 80% of its bookings are group trips, yet only 1% of group bookings come from shared wishlists. The hard step is list → booking.
+
+MY SOLUTION
+• Villas shared on WhatsApp become a trip list automatically.
+• The list holds one set of dates and one group size, so every villa shows a live per-person price for this exact trip.
+• Friends vote "I'm in" or "Not for me" with one tap and leave notes.
+• Changing dates or group size reprices the list for everyone. Villas that no longer fit are marked, with votes kept.
+• When more than half are in, the organiser holds the villa for 30 minutes and pays. Everyone is added to the booking.
+• Optional: each friend gets a UPI request for their share.
+
+WHEN SOMETHING GOES WRONG
+• The villa sells out mid-vote. The guest sees what happened in plain words, the votes and notes are kept, and villas still free for the same dates and group appear with the price difference. One tap holds an alternative, or the group can move to the favourite's next free dates.
+
+HOW WE'D KNOW IT WORKED
+• Share of group bookings that start from a shared list (Airbnb's baseline is around 1%).
+• Invite opened → first vote rate.
+• Time from list created to booking.
+• Share of sell-out moments that still end in a booking.
+• Holds that expire unpaid (watch this, so holds don't block villas for nothing).
+
+WHAT I'D DO NEXT
+• Design what happens when a hold expires before payment.
+• A/B test the 30-minute hold against "reserve now, pay later".
+• Split payment with a short deadline inside the hold.
+
+WHY THESE CHOICES
+• 30-minute hold, not days: Airbnb retired its 72-hour group holds after hosts objected to the long block.
+• Majority, not everyone: waiting for every member stalls groups.
+• Real availability only: India's 2023 dark-pattern rules ban fake "only 2 left" urgency.
+• Built from Spacez parts: villa card, guest picker, Payment Summary, copper buttons, Lexend.
+
+ASSUMPTIONS
+• Majority means more than half of the list's members.
+• The hold is a real server-side lock with a timeout.
+• Groups above 8 pay ₹1,000 per extra guest per night; Christmas week is about 15% higher. Both are invented to show repricing.
+• Prices, people and photos are placeholders.
+
+AI USE
+• Claude (Anthropic): research summaries, the web version, colour and font matching from app screenshots, and drafting these notes. Villa photos are AI-generated placeholders.
+• [Edit so this matches exactly what you did.]
